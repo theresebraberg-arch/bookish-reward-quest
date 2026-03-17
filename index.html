@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bookish Reward Quest Deluxe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <div class="grid">
+      <section class="card">
+        <div class="title-row">
+          <div class="icon">✨</div>
+          <div>
+            <h1>Bookish Reward Quest Deluxe</h1>
+            <p class="subtitle">Slumpa en utmaning, klara den och lås upp en belöning som matchar svårighetsgraden.</p>
+          </div>
+        </div>
+
+        <div class="pill-row" id="categoryButtons"></div>
+
+        <div class="stats">
+          <div class="stat">
+            <small>Level</small>
+            <strong id="levelValue">1</strong>
+          </div>
+          <div class="stat">
+            <small>Klarade</small>
+            <strong id="completedValue">0</strong>
+          </div>
+          <div class="stat">
+            <small>Badge</small>
+            <strong id="badgeValue">Tiny Reader</strong>
+          </div>
+          <div class="stat">
+            <small>Super quests</small>
+            <strong id="superCountValue">0</strong>
+          </div>
+        </div>
+
+        <div class="quest-box">
+          <div class="quest-head">
+            <span class="tag" id="categoryTag">Kategori: Reading</span>
+            <span class="tag" id="streakTag">Streak: 0</span>
+            <span class="difficulty easy" id="difficultyTag">Svårighet: Easy</span>
+          </div>
+
+          <div class="challenge-area">
+            <div>
+              <div class="challenge-label">Din utmaning</div>
+              <div class="challenge-text" id="challengeText">Tryck på någon knapp för att få din första utmaning ✨</div>
+            </div>
+          </div>
+
+          <div class="actions">
+            <button class="btn btn-primary" id="generateBtn">✨ Slumpa vanlig utmaning</button>
+            <button class="btn btn-super" id="superBtn">🔥 Slumpa super quest</button>
+            <button class="btn btn-secondary" id="completeBtn">✔ Jag klarade den</button>
+            <button class="btn btn-outline" id="resetBtn">↺ Börja om</button>
+          </div>
+
+          <div class="reward-box" id="rewardBox">
+            <div class="reward-area">
+              <div>
+                <div class="reward-label">Din belöning</div>
+                <div class="reward-text" id="rewardText"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="progress-wrap">
+            <div class="progress-head">
+              <span>Progress till nästa level</span>
+              <span id="progressText">0 / 3</span>
+            </div>
+            <div class="progress">
+              <div class="progress-bar" id="progressBar"></div>
+            </div>
+          </div>
+
+          <div class="small-note">Vanliga utmaningar ger easy eller medium. Super quest ger bara hard eller super-hard, och då kan du få större belöningar.</div>
+        </div>
+      </section>
+
+      <aside>
+        <div class="card how" style="margin-bottom:24px;">
+          <h2 class="side-title">Så funkar det</h2>
+          <p>1. Välj kategori om du vill styra känslan lite.</p>
+          <p>2. Klicka på vanlig knapp för easy/medium eller super quest för tuffare utmaningar.</p>
+          <p>3. Klicka på klar när du faktiskt gjort utmaningen.</p>
+          <p>4. Ju svårare quest, desto roligare belöning.</p>
+        </div>
+
+        <div class="card" style="margin-bottom:24px;">
+          <h2 class="side-title">Belöningsnivåer</h2>
+          <p><strong>Easy:</strong> små mysbelöningar</p>
+          <p><strong>Medium:</strong> lite större treat</p>
+          <p><strong>Hard:</strong> riktiga rewards</p>
+          <p><strong>Super:</strong> bokköp, flera böcker eller stor treat ✨</p>
+        </div>
+
+        <div class="card">
+          <h2 class="side-title">Senaste quests</h2>
+          <div id="historyList" class="history-list">
+            <p class="empty">Inga klarade utmaningar ännu — din questlogg väntar ✨</p>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

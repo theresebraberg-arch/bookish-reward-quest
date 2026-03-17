@@ -1,0 +1,233 @@
+{
+  "badges": [
+    {
+      "threshold": 1,
+      "name": "Tiny Reader"
+    },
+    {
+      "threshold": 3,
+      "name": "Cozy Challenger"
+    },
+    {
+      "threshold": 5,
+      "name": "TBR Conqueror"
+    },
+    {
+      "threshold": 8,
+      "name": "Reading Sprite"
+    },
+    {
+      "threshold": 12,
+      "name": "Bookish Legend"
+    },
+    {
+      "threshold": 20,
+      "name": "Quest Master"
+    },
+    {
+      "threshold": 30,
+      "name": "Story Sorcerer"
+    }
+  ],
+  "challenges": {
+    "Reading": {
+      "easy": [
+        "Läs 10 sidor",
+        "Läs 15 sidor",
+        "Läs 20 sidor",
+        "Läs i 10 minuter",
+        "Läs i 15 minuter",
+        "Läs ett kapitel",
+        "Läs två korta kapitel",
+        "Läs 10 sidor innan du gör något annat",
+        "Läs 10 sidor i soffan",
+        "Läs 10 sidor i sängen",
+        "Läs 15 minuter i din mysigaste läshörna",
+        "Läs under en kopp te eller kaffe"
+      ],
+      "medium": [
+        "Läs 30 sidor",
+        "Läs 40 sidor",
+        "Läs 50 sidor",
+        "Läs i 30 minuter",
+        "Läs i 45 minuter",
+        "Läs 3 kapitel i rad",
+        "Läs utan mobilen i 30 minuter",
+        "Läs innan läggdags istället för att scrolla",
+        "Läs två pass under samma dag",
+        "Läs 25 sidor på morgonen och 25 på kvällen",
+        "Läs 45 minuter i sträck",
+        "Läs 1 timme totalt idag"
+      ],
+      "hard": [
+        "Läs 75 sidor",
+        "Läs 100 sidor",
+        "Läs 120 sidor",
+        "Läs i 1 timme utan att titta på mobilen",
+        "Läs i 90 minuter totalt idag",
+        "Läs 5 kapitel i rad",
+        "Läs två pass á 45 minuter samma dag",
+        "Läs klart 40% av din nuvarande bok",
+        "Läs 75 sidor och skriv sedan 3 meningar om boken",
+        "Läs 1 timme i en bok du skjutit upp"
+      ],
+      "super": [
+        "Läs 150 sidor på en dag",
+        "Läs 200 sidor på en dag",
+        "Läs i 2 timmar totalt idag utan mobil under passen",
+        "Läs i 3 timmar totalt idag",
+        "Läs klart en hel bok inom 24 timmar",
+        "Läs varje dag i 3 dagar i rad minst 45 min per dag",
+        "Läs varje dag i 5 dagar i rad",
+        "Läs klart halva en bok du länge skjutit upp"
+      ]
+    },
+    "Cozy": {
+      "easy": [
+        "Gör en varm dryck och läs i 15 minuter",
+        "Tänd mysbelysning och läs ett kapitel",
+        "Ta fram filt och läs 20 minuter",
+        "Läs med lugn musik i bakgrunden i 15 minuter",
+        "Gör en liten cozy lässtund med filt"
+      ],
+      "medium": [
+        "Skapa en riktig cozy reading date med snacks",
+        "Läs med lugn musik i 45 minuter",
+        "Gör din läshörna extra fin innan du läser 30 minuter",
+        "Läs i 1 timme med mysbelysning",
+        "Planera en extra mysig lässtund och genomför den idag"
+      ],
+      "hard": [
+        "Planera en hel cozy läskväll och läs i 90 minuter",
+        "Läs i 1 timme med snacks och helt utan mobil",
+        "Bygg upp maximal mysstämning och läs 75 sidor",
+        "Gör en full reading night med dryck och 90 min läsning"
+      ],
+      "super": [
+        "Gör en full reading night: dryck, snacks och 2 timmars läsning",
+        "Läs hela kvällen istället för att scrolla eller se något",
+        "Skapa en perfekt cozy setup och läs klart minst 100 sidor"
+      ]
+    },
+    "TBR": {
+      "easy": [
+        "Välj en bok från din äldsta TBR",
+        "Plocka upp en bok du skjutit upp länge och läs 15 minuter",
+        "Läs första kapitlet i en bok du nästan glömt",
+        "Ge en gammal hyllvärmare 10 minuter"
+      ],
+      "medium": [
+        "Läs 50 sidor i en bok du skjutit upp",
+        "Ge en 'kanske senare'-bok en chans i 30 minuter",
+        "Börja på en bok du köpte för länge sen",
+        "Läs vidare i en TBR-bok du pausat"
+      ],
+      "hard": [
+        "Läs 100 sidor i en bok du nästan gett upp på",
+        "Fortsätt på en uppskjuten bok i 1 timme utan mobil",
+        "Ta en TBR-bok och läs så långt att du verkligen kan avgöra om den stannar",
+        "Läs 75 sidor i den äldsta boken på din TBR"
+      ],
+      "super": [
+        "Läs klart en bok från den äldsta delen av din TBR",
+        "Rensa en TBR-bok genom att läsa minst 150 sidor eller avsluta den",
+        "Välj en gammal hyllvärmare och ge den en ärlig heldagschans"
+      ]
+    },
+    "Challenge": {
+      "easy": [
+        "Läs två korta pass idag",
+        "Läs 25 sidor och skriv en snabb känsla efteråt",
+        "Läs utan notiser i 20 minuter",
+        "Läs 15 minuter direkt när du vaknar"
+      ],
+      "medium": [
+        "Läs totalt 1 timme idag",
+        "Läs 60 sidor och skriv ner ett citat",
+        "Läs tre gånger under samma dag",
+        "Läs 45 minuter och sammanfatta med 2 meningar"
+      ],
+      "hard": [
+        "Läs varje dag i 3 dagar i rad",
+        "Läs 2 timmar totalt idag",
+        "Läs klart 50% av en bok",
+        "Läs i 1 timme och skriv sedan kort vad du tyckte",
+        "Läs 100 sidor och markera 3 citat"
+      ],
+      "super": [
+        "Läs varje dag i 5 dagar i rad",
+        "Läs 250 sidor på två dagar",
+        "Avsluta en bok och skriv en minirecension direkt efteråt",
+        "Gör en hel läsdag med minst 3 timmars total läsning"
+      ]
+    },
+    "Journal": {
+      "easy": [
+        "Skriv 3 meningar om din bok",
+        "Sätt betyg + emoji på din bok",
+        "Skriv ner ett citat du gillar",
+        "Ta ett snabbt foto på din bok"
+      ],
+      "medium": [
+        "Uppdatera din läsdagbok ordentligt",
+        "Ta ett fint bookstagram-foto och skriv en caption",
+        "Skriv en liten reflektion efter 30 min läsning",
+        "Gör en snygg miniuppdatering i din läsdagbok"
+      ],
+      "hard": [
+        "Skriv en minirecension efter att du läst 75 sidor",
+        "Gör en full journaluppdatering efter 1 timmes läsning",
+        "Skriv fem meningar om hur boken känns och varför"
+      ],
+      "super": [
+        "Läs klart en bok och skriv en riktig recension direkt efteråt",
+        "Gör ett helt journalpass med foto, betyg och reflektion",
+        "Dokumentera en hel läsdag i din läsdagbok"
+      ]
+    }
+  },
+  "rewards": {
+    "easy": [
+      "Ät en godis idag",
+      "Drick något extra gott medan du läser",
+      "15 min extra lästid",
+      "30 min extra lästid",
+      "Ta en mysig lässtund med snacks",
+      "Se BookTok utan dåligt samvete",
+      "Läs exakt vad du vill nästa gång",
+      "Ta ett mysigt bokfoto",
+      "Unna dig något litet gott",
+      "Tänd ett ljus till nästa läspass",
+      "Sätt en gullig sticker i din planner",
+      "Gör en kopp te eller kaffe"
+    ],
+    "medium": [
+      "Köp ett nytt bokmärke eller något litet bokigt",
+      "Planera en mysig bokkväll",
+      "Ta en helt fri lässtund utan regler",
+      "Unna dig favorit-snacks till nästa läspass",
+      "Köp en liten treat till dig själv",
+      "Se en film eller serie baserad på en bok",
+      "Bestäm nästa bok helt fritt",
+      "Gör en mini book haul med något litet"
+    ],
+    "hard": [
+      "Köp en ny bok",
+      "Beställ en bok du verkligen vill ha",
+      "Gör en stor cozy kväll med bok + snacks",
+      "Ta en helt fri läsdag utan dåligt samvete",
+      "Köp något bokrelaterat du länge velat ha",
+      "Unna dig en större treat",
+      "Planera en bokshoppingrunda"
+    ],
+    "super": [
+      "Super reward: köp en ny bok utan dåligt samvete",
+      "Super reward: beställ flera böcker",
+      "Super reward: bokshoppingdag unlocked",
+      "Super reward: stor treat + helt fri läskväll",
+      "Super reward: du får välja exakt vilken bok du vill köpa",
+      "Super reward: main character reader mode ✨",
+      "Super reward: bygg en liten mini-haul"
+    ]
+  }
+}
